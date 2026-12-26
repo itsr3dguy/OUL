@@ -64,4 +64,4 @@ The official license text can be found in:
 
 Current version:
 
-**Open Use License (OUL) v1.0**
+**Open Use License (OUL) v1.1**
